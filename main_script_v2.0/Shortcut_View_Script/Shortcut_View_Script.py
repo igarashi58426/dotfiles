@@ -71,6 +71,9 @@ if __name__ == '__main__':
     mine_Shortcutlist = []
     Viewmode_Shortcutlist =  []
     game_Shortcutlist = []
+
+    # 現在のディレクトリのパスを取得
+    os.chdir(os.getcwd() + '\\..')
     for ahkfile in os.listdir():
         if ahkfile[-4:] == '.ahk':
 
