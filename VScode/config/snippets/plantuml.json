@@ -1,0 +1,47 @@
+{
+    "plantuml": {
+        "prefix": "plantuml_code",
+        "body": [
+            "@startuml",
+            "$0",
+            "@enduml"
+        ],
+        "description": "plantuml用コードブロック"
+    },
+    "plantuml_json": {
+        "prefix": "plantuml_json",
+        "body": [
+            "@startjson",
+            "$0",
+            "@endjson"
+        ],
+        "description": "jsonビジュアル表示"
+    },
+    "plantuml_yaml": {
+        "prefix": "plantuml_yaml",
+        "body": [
+            "@startyaml",
+            "$0",
+            "@endtyaml"
+        ],
+        "description": "YAMLビジュアル表示"
+    },
+    "plantuml_regex": {
+        "prefix": "plantuml_regex",
+        "body": [
+            "@startregex",
+            "$0",
+            "@endregex"
+        ],
+        "description": "正規表現ビジュアル表示"
+    },
+    "plantuml_mindmap": {
+        "prefix": "plantuml_mindmap",
+        "body": [
+            "@startmindmap",
+            "$0",
+            "@endmindmap"
+        ],
+        "description": "マインドマップ"
+    }
+}
