@@ -1,11 +1,11 @@
 # インストールツール一覧
-# btop dnsutils jq
+# btop dnsutils jq gh
 # oxker 
 # opencode pi-codeing-agent
 
 # btop dnsutils jq
 sudo apt update
-sudo apt install -y btop dnsutils jq
+sudo apt install -y btop dnsutils jq gh
 
 # oxker
 curl -s https://raw.githubusercontent.com/mrjackwills/oxker/main/install.sh | \
