@@ -127,7 +127,7 @@ F13 & F1::{
         if(long_press_timeout) {
             Send("{Volume_Mute}") ;[CapsLock] + [F1(1回押し)] -> [ミュート]
         }else{
-            Send("{Blind}#^{v}") ;[CapsLock] + [F1--(長押し)] -> [win + Ctrl + v (サウンド出力の選択)
+            Send("{Blind}#^{v}") ;[CapsLock] + [F1--(長押し)] -> [win + Ctrl + v (サウンド出力の選択)]
         }
         KeyWait(key)
     }
@@ -178,7 +178,7 @@ F13 & F11::Pause ;[CapsLock] + [F11] -> [スクリプトを一時停止する]
 F13 & F12::ExitApp ;[CapsLock] + [F12] -> [スクリプトを終了する]
 
 F13 & r::Send("{Blind}{WheelUp 4}") ;[CapsLock] + [r] -> [ホイール↑4回]
-F13 & f::Send("{Blind}{WheelDown 4}") ;[CapsLock] + [f] -> [ホイール↓4回] "
+F13 & f::Send("{Blind}{WheelDown 4}") ;[CapsLock] + [f] -> [ホイール↓4回]
 F13 & z::Send("{Blind}^{z}") ;[CapsLock] + [z] -> [Ctrl+z (戻る)]
 F13 & x::Send("{Blind}^{x}") ;[CapsLock] + [x] -> [Ctrl+x (切り取り)]
 F13 & c::Send("{Blind}^{c}") ;[CapsLock] + [c] -> [Ctrl+c (コピー)]
@@ -345,7 +345,7 @@ F13 & SC028::{
             InsertText(now_time) ;[CapsLock] + [:: (2回押し)] -> [HH:mm:ss]
         }else{
             now_time := FormatTime(, "HH:mm")
-            InsertText(now_time) ;[CapsLock] + [:(1回押し)] -> [HH:mm:ss]
+            InsertText(now_time) ;[CapsLock] + [:(1回押し)] -> [HH:mm]
         }
     }else{
         now_time := FormatTime(, "HH:mm:ss")

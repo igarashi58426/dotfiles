@@ -41,6 +41,8 @@
 ; 記号キー[ - ] + [capslock] は罫線に使用済み
 ; 記号キー[ / ] + [capslock] はコメントアウトに使用済み
 ; 記号キー[ @ ] + [capslock] はコードブロックに使用済み
+; 記号キー[ ; ] + [capslock] は日付入力に使用済み(CapslLock_shortcut.ahk)
+; 記号キー[ : ] + [capslock] は時刻入力に使用済み(CapslLock_shortcut.ahk)
 
 ; 記号キー[ ^ ] + [capslock] → [ ^ ]
 F13 & ^::InsertText("^")

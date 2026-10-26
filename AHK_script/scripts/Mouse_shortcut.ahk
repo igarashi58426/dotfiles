@@ -32,7 +32,7 @@ RButton & XButton2::{
             Send("^{c}") ;[マウス右] + [マウス進む] -> [Ctrl+c(コピー)]
         }
     }else{
-        Send("^{x}") ;[マウス右] + [マウス進む--(長押し)] -> [Ctrl+c(切り取り)]
+        Send("^{x}") ;[マウス右] + [マウス進む--(長押し)] -> [Ctrl+x (切り取り)]
     }
     KeyWait(key)
     return
@@ -89,13 +89,13 @@ RButton & 9::Send("{Blind}{Right}") ;[マウス右] + [9] -> [→]
 +WheelUp::Send("{WheelLeft 2}") ;[Shift] + [ホイール↑] -> [ホイール←左]
 +WheelDown::Send("{WheelRight 2}") ;[Shift] + [ホイール↓] -> [ホイール→右]
 
-#!WheelDown::Send("{Volume_Down}") ;[win] + [Alt] + [ホイール↑] -> [音量アップ]
-#!WheelUp::Send("{Volume_Up}") ;[win] + [Alt] + [ホイール↓] -> [音量ダウン]
+#!WheelDown::Send("{Volume_Down}") ;[win] + [Alt] + [ホイール↓] -> [音量ダウン]
+#!WheelUp::Send("{Volume_Up}") ;[win] + [Alt] + [ホイール↑] -> [音量アップ]
 
 #WheelDown::{
     like_ctrl_key := "ESC"
     If (GetKeyState(like_ctrl_key,"P")) {
-        down_monitor_luminance() ;[] + [ホイール↑] -> [モニター輝度3増加]
+        down_monitor_luminance() ;[ESC] + [Win] + [ホイール↓] -> [モニター輝度3減少]
     }
     Else {
         send("{Blind}#{down}") ;[win] + [ホイール↓] -> [win + ↓ (ウィンドウ縮小)]
@@ -107,7 +107,7 @@ RButton & 9::Send("{Blind}{Right}") ;[マウス右] + [9] -> [→]
 #WheelUp::{
     like_ctrl_key := "ESC"
     If (GetKeyState(like_ctrl_key,"P")) {
-        up_monitor_luminance() ;[] + [ホイール↑] -> [モニター輝度3増加]
+        up_monitor_luminance() ;[ESC] + [Win] + [ホイール↑] -> [モニター輝度3増加]
     }
     Else {
         WinMaximize("A") ;[win] + [ホイール↑] -> [win + ↑ (ウィンドウ最大化)]

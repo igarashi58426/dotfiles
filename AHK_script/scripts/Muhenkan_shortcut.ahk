@@ -1,5 +1,5 @@
 ;***********************無変換ショートカット*****************************************************
-SC07B up::set_direct_input_mode() ; [無変換] -> [直直接入力モード接入力]
+SC07B up::set_direct_input_mode() ; [無変換(離した時)] -> [直接入力モードに移行]
 
 SC07B & a::{
     normal_and_3rd_key_function("{Blind}^{a}", "F13", "^{Left}")
@@ -38,12 +38,12 @@ SC07B & q::{
         if(not_long_press){
             is_double_press := KeyWait(key, "D T0.2")
             if(is_double_press){
-                Send("^{j}") ;[無変換] + [無変換] + [qq(2回押し)] -> [Ctrl + j (出力パネルの表示/非表示)]
+                Send("^{j}") ;[Shift] + [無変換] + [q(2回押し)] -> [Ctrl + j (出力パネルの表示/非表示)]
             }else{
                 Send("^{b}") ;[無変換] + [q(1回押し)] -> [Ctrl + b (サイドパネルの表示/非表示)]
             }
         }else{
-            Send("^+{j}") ;[無変換] + [j--(長押し)] -> [Ctrl + shift + j (パネル最大化)]
+            Send("^+{j}") ;[無変換] + [q--(長押し)] -> [Ctrl + shift + j (パネル最大化)]
         }
         KeyWait(key)
     }

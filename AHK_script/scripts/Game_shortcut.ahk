@@ -3,8 +3,8 @@ F13 up::Send("{Blind}{LCtrl up}")
 
 LWin::Return ;[win] -> [(ゲーム中)無効]
 
-#!WheelDown::Send("{Volume_Down}") ;[win] + [Alt] + [ホイール↑] -> [(ゲーム中)音量アップ]
-#!WheelUp::Send("{Volume_Up}") ;[win] + [Alt] + [ホイール↓] -> [(ゲーム中)音量ダウン]
+#!WheelDown::Send("{Volume_Down}") ;[win] + [Alt] + [ホイール↓] -> [(ゲーム中)音量ダウン]
+#!WheelUp::Send("{Volume_Up}") ;[win] + [Alt] + [ホイール↑] -> [(ゲーム中)音量アップ]
 
 
 ;***********装飾キーメモ************/

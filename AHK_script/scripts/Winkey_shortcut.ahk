@@ -1,9 +1,9 @@
 ﻿; ====================追加ショートカット====================
 
-#a::Send("{Blind}#^{v}") ;[win] + [a] -> [win + Ctrl + v (サウンド出力の選択)
-#s::Send("{Blind}#+{s}") ;[win] + [s] -> [win + Shift + s (スクリーンショット)
+#a::Send("{Blind}#^{v}") ;[win] + [a] -> [win + Ctrl + v (サウンド出力の選択)]
+#s::Send("{Blind}#+{s}") ;[win] + [s] -> [win + Shift + s (スクリーンショット)]
 #c::Run("calc.exe") ;[win] + [c] -> [電卓を起動]
-#q::Send("^{p}") ;[win] + [s] -> [Ctrl + p (印刷)]
+#q::Send("^{p}") ;[win] + [q] -> [Ctrl + p (印刷)]
 
 #!Up::MouseMove(0,-40,1,"R")   ;[win] + [Alt] + [↑] -> [マウスカーソル移動(上)]
 #!Down::MouseMove(0,40,1,"R")  ;[win] + [Alt] + [↓] -> [マウスカーソル移動(下)]
