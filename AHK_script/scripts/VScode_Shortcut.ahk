@@ -19,12 +19,12 @@
     if(not_long_press){
         is_double_press := KeyWait(key, "D T0.2")
         if(is_double_press){
-            Send("^{@}") ;[CapsLock] + [qq(2回押し)] -> [Ctrl + j (出力パネルの表示/非表示)]
+            Send("^{j}") ;[Ctrl] + [shift] + [qq(2回押し)] -> [Ctrl + j (出力パネルの表示/非表示)]
         }else{
-            Send("^{b}") ;[CapsLock] + [q(1回押し)] -> [Ctrl + b (サイドパネルの表示/非表示)]
+            Send("^{b}") ;[Ctrl] + [shift] + [q(1回押し)] -> [Ctrl + b (サイドパネルの表示/非表示)]
         }
     }else{
-        Send("^+{j}") ;[Ctrl] + [j--(長押し)] -> [Ctrl + shift + j (パネル最大化)]
+        Send("^+{j}") ;[Ctrl] + [shift] + [q--(長押し)] -> [Ctrl + shift + j (パネル最大化)]
     }
     KeyWait(key)
     return
