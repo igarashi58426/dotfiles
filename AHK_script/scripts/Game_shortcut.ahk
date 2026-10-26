@@ -1,5 +1,5 @@
-﻿F13::Send("{Blind}{Ctrl}") ;[CapsLock] -> [(ゲーム中)Ctrl]
-F13 up::Send("{Blind}{Ctrl}")
+﻿F13::Send("{Blind}{LCtrl down}") ;[CapsLock] -> [Ctrl(押している間維持)]
+F13 up::Send("{Blind}{LCtrl up}")
 
 LWin::Return ;[win] -> [(ゲーム中)無効]
 

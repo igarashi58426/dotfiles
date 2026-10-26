@@ -85,13 +85,21 @@ SetTimer(WatchStuckKeys, 250)
 ;監視対象2: 標準修飾キー(Ctrl / Shift / Alt / Win)
 ;  ShiftはShift & F13でプレフィックスに使われているが、標準修飾キーは
 ;  カスタム組み合わせでも握りつぶされないため通常の修飾キー監視で対応
+;  ※例外: ゲームモード中にF13(CapsLock)を押している間はCtrlを監視しない
+;    (F13→Ctrlホールドが「論理Down・物理Up」となり誤検出するため)
 ;
 ;※XButton1/XButton2の単独押しは{down}→100ms→{up}の擬似クリックのため
 ;  一時的に「論理Down・物理Up」が約100ms生じるが、250ms×2回の検出条件では誤検出しない
 WatchStuckKeys(){
     static WatchKeys := ["z", "q", "Tab", "F13", "SC073", "SC07B", "RButton", "XButton1", "XButton2", "AppsKey", "LControl", "RControl", "LShift", "RShift", "LAlt", "RAlt", "LWin", "RWin"]
     static StuckCounts := Map()
+    ;ゲームモードの F13(CapsLock)→ Ctrl ホールド(Game_shortcut.ahk)は
+    ;意図的な「論理Down・物理Up」状態のため、F13 が物理的に押されている間は
+    ;Ctrl を監視から除外する(保険がホールドを強制解除しないようにする)
+    f13_physically_down := GetKeyState("F13", "P")
     For key in WatchKeys {
+        If (f13_physically_down && (key = "LControl" || key = "RControl"))
+            Continue
         If (GetKeyState(key) && !GetKeyState(key, "P")){
             StuckCounts[key] := StuckCounts.Get(key, 0) + 1
             If (StuckCounts[key] >= 2){
