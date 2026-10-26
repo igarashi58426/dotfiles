@@ -43,7 +43,7 @@ SetTimer(WatchStuckKeys, 250)
 #Include config/Game_group.ahk
 
 ;====================ショートカットスクリプトの読み込み====================
-#HotIf not WinActive("ahk_group Disable_software") AND not WinExist("ScriptsscriptsDisabled")
+#HotIf not WinActive("ahk_group Disable_software") AND not WinExist("ScriptDisabled")
     #Include scripts/asdw_shortcut.ahk
     #Include scripts/Key_remapping.ahk
     #Include scripts/CapslLock_shortcut.ahk
