@@ -321,11 +321,16 @@ F13 & SC027::{
     If(not_long_press){
         is_double_press := KeyWait(key, "D T0.2")
         If(is_double_press){
-            now_day := FormatTime(, "yyyy年MM月dd日")
-            InsertText(now_day) ;[CapsLock] + [;;(2回押し)] -> [yyyy年MM月dd日]
+            if(KeyWait(key, "T0.3") and KeyWait(key, "D T0.2") ){
+                now_day := FormatTime(, "yyyy-MM-dd")
+                InsertText(now_day) ;[CapsLock] + [;;;(3回押し)] -> [yyyy-MM-dd]
+            }else{
+                now_day := FormatTime(, "yyyy/MM/dd")
+                InsertText(now_day) ;[CapsLock] + [;;(2回押し)] -> [yyyy/MM/dd]
+            }
         }else{
-            now_day := FormatTime(, "yyyy/MM/dd")
-            InsertText(now_day) ;[CapsLock] + [;(1回押し)] -> [yyyy/MM/dd]
+            now_day := FormatTime(, "yyyy年MM月dd日")
+            InsertText(now_day) ;[CapsLock] + [;(1回押し)] -> [yyyy年MM月dd日]
         }
     }else{
         iso_time := FormatTime(, "yyyy-MM-ddTHH:mm:ss+09:00")
