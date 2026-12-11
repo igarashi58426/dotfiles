@@ -7,7 +7,7 @@ GroupAdd("Disable_software", "ahk_class FREEDOM WARS Remastered")
 GroupAdd("Disable_software", "Mecha BREAK")
 GroupAdd("Disable_software", "星之翼")
 GroupAdd("Disable_software", "Overwatch")
-
+GroupAdd("Disable_software", "Core Keeper")
 
 ;***********装飾キーメモ************/
 ;キー名 説明                        /
